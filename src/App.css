@@ -1,0 +1,28 @@
+@keyframes float-genie {
+  0%, 100% { transform: translateY(0) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(2deg); }
+}
+
+.genie-image {
+  animation: float-genie 6s infinite ease-in-out;
+}
+.speech-bubble {
+  position: absolute;
+  top: 10px;        /* distance from top of the card */
+  left: 10px;       /* distance from left of the card */
+  transform: none;  /* remove horizontal centering */
+  background: rgba(255, 255, 255, 0.95);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.6rem;
+  color: #111;
+  white-space: nowrap;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  animation: speak 5s infinite;
+}
+
+@keyframes speak {
+  0%, 40%, 100% { opacity: 0; transform: translateY(5px); }
+  50%, 90% { opacity: 1; transform: translateY(0); }
+}
+
